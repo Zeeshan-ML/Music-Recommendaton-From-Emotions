@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pydantic-settings
+opencv-python
+deepface
+spotipy
+pillow
+numpy
+python-dotenv
+tensorflow
+requests
+aiofile
